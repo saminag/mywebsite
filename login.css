@@ -1,0 +1,73 @@
+/* Background with image */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url("pic3.jpg") no-repeat center center/cover;
+}
+
+/* Dark overlay for readability */
+.overlay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Login/Register Box */
+.login-box {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 2rem;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+/* Heading */
+.login-box h1 {
+  font-family: "Georgia", serif;
+  font-style: italic;
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+  color: #7b4b3a;
+  letter-spacing: 2px;
+}
+
+/* Labels & Inputs */
+.login-box label {
+  display: block;
+  text-align: left;
+  font-weight: bold;
+  margin: 0.6rem 0 0.3rem;
+  color: #4b2e2e;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+/* Button */
+.login-box button {
+  width: 100%;
+  padding: 0.8rem;
+  background: #7b4b3a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-box button:hover {
+  background: #5a3b2e;
+}

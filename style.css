@@ -1,0 +1,159 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f0e6; /* light beige */
+  color: #4b2e2e; /* deep brown */
+}
+
+/* Header */
+header {
+  background-color: #7b4b3a; /* rich brown */
+  color: #f5f0e6;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+
+/* Navigation */
+nav {
+  background-color: #c8a888; /* beige-brown */
+  display: flex;
+  justify-content: center;
+  padding: 0.7rem;
+}
+
+nav a {
+  color: #4b2e2e;
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #7b4b3a;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+  background-color: #e9dbc7;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #5a3b2e;
+}
+
+/* Content Cards */
+.content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.card {
+  background-color: #fff8f0;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(75, 46, 46, 0.2);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #7b4b3a;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background-color: #7b4b3a;
+  color: #f5f0e6;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+  background-color: #5a3b2e;
+  transform: scale(1.05);
+}
+
+/* Recipe Pages (cookies, bread, cake, pastries) */
+.recipe {
+  max-width: 800px;
+  margin: 2rem auto;
+  background: #fff8f0;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(75, 46, 46, 0.2);
+}
+
+.recipe h2 {
+  text-align: center;
+  color: #7b4b3a;
+  margin-bottom: 1rem;
+}
+
+.recipe h3 {
+  margin-top: 1.5rem;
+  color: #4b2e2e;
+}
+
+.recipe ul,
+.recipe ol {
+  margin-left: 1.5rem;
+  line-height: 1.6;
+}
+
+.recipe li {
+  margin-bottom: 0.6rem;
+}
+
+/* Back Button */
+.back-btn {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.6rem 1.2rem;
+  background: #7b4b3a;
+  color: #f5f0e6;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.back-btn:hover {
+  background: #5a3b2e;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: #7b4b3a;
+  color: #f5f0e6;
+  padding: 1rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
